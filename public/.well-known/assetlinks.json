@@ -1,11 +1,17 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "uz.umr.app",
       "sha256_cert_fingerprints": [
-        "BE:EA:88:BB:5A:09:34:E2:E6:F2:A6:57:CA:38:4C:1C:D3:23:81:EB:E3:65:5B:50:62:91:91:2D:FD:D1:2D:EC"
+        "BE:EA:88:BB:5A:09:34:E2:E6:F2:A6:57:CA:38:4C:1C:D3:23:81:EB:E3:65:5B:50:62:91:91:2D:FD:D1:2D:EC",
+        "60:2B:7B:4A:FD:2B:09:DF:47:C3:3C:DE:82:2C:64:99:02:F9:D5:CD:A0:D4:B7:C5:67:42:CD:9A:CA:7A:41:92",
+        "65:72:BA:71:C4:F1:D8:D1:8D:67:E6:26:03:A7:D4:27:66:38:43:98:7D:67:5A:3E:61:28:D1:1A:E4:F9:69:16",
+        "94:C8:7E:69:AE:E0:11:F5:5E:3B:9B:0A:C1:7E:C7:17:E9:F0:FA:72:22:21:B4:B1:16:48:DA:9D:0B:93:80:F4"
       ]
     }
   }
